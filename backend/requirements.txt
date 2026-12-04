@@ -1,0 +1,8 @@
+flask==3.1.0
+flask-cors==6.0.1
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.0
+scikit-fuzzy==0.5.0
+scipy==1.13.1
+networkx==3.4.2
